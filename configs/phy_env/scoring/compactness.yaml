@@ -1,0 +1,10 @@
+# 📡 Trading signals: https://194-242-56-10.sslip.io/m/gh
+type: weighted
+
+granularity: final
+
+infeasible_penalty: 0.0
+
+components:
+  - type: bbox_compactness
+    weight: 1.0
